@@ -1,0 +1,11 @@
+C:\Users\sboyle\Desktop\code_learning\c#\social_app\Domain\bin\Debug\net10.0\Domain.deps.json
+C:\Users\sboyle\Desktop\code_learning\c#\social_app\Domain\bin\Debug\net10.0\Domain.dll
+C:\Users\sboyle\Desktop\code_learning\c#\social_app\Domain\bin\Debug\net10.0\Domain.pdb
+C:\Users\sboyle\Desktop\code_learning\c#\social_app\Domain\obj\Debug\net10.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sboyle\Desktop\code_learning\c#\social_app\Domain\obj\Debug\net10.0\Domain.AssemblyInfoInputs.cache
+C:\Users\sboyle\Desktop\code_learning\c#\social_app\Domain\obj\Debug\net10.0\Domain.AssemblyInfo.cs
+C:\Users\sboyle\Desktop\code_learning\c#\social_app\Domain\obj\Debug\net10.0\Domain.csproj.CoreCompileInputs.cache
+C:\Users\sboyle\Desktop\code_learning\c#\social_app\Domain\obj\Debug\net10.0\Domain.dll
+C:\Users\sboyle\Desktop\code_learning\c#\social_app\Domain\obj\Debug\net10.0\refint\Domain.dll
+C:\Users\sboyle\Desktop\code_learning\c#\social_app\Domain\obj\Debug\net10.0\Domain.pdb
+C:\Users\sboyle\Desktop\code_learning\c#\social_app\Domain\obj\Debug\net10.0\ref\Domain.dll
